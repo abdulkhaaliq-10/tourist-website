@@ -1,0 +1,212 @@
+body{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-family: "Funnel Display", sans-serif;
+    background-color: #EBEFF1;
+}
+
+.main-container{
+    width: 100%;
+    height: 100vh;
+}
+
+.navbar-container{
+    width: 100%;
+    height: 80px;
+    background-color: #F7FAFC;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.icon-container{
+    display: flex;
+    align-items: center;
+}
+
+.logo{
+    width: 35px;
+    height: 25px;
+    border-radius: 50%;
+    margin-left: 20px;
+}
+
+.nav-links{
+    display: flex;
+    align-items: center;
+    margin-right: 30px;
+    gap: 30px;
+}
+
+.brand-name{
+    font-size: 20px;
+    font-weight: bold;
+    color: #1A202C;
+}
+
+.nav-links p{
+    font-size: 12px;
+    color: #1A202C;
+    cursor: pointer;
+}
+
+.Book-trip-button{
+    background-color: #005770;
+    color: #F7FAFC;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.main-image-container{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("main-image.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    color: white;
+
+}
+
+.container-2{
+    margin-left: 40px;
+    display: flex;
+    flex-direction: column;
+    background-color: transparent;
+}
+
+.button-1{
+    background-color: #005770;
+    color: #F7FAFC;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.button-2{
+    background-color: black;
+    color: #f7f7f7;
+    opacity: 0.7;
+    border: 1px solid #005770;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: 1px solid #fefefe;
+}
+
+.main-button-container{
+    margin-top: 20px;
+    gap: 10px;
+}
+
+.package-container-text-box{
+    width:100%;
+    margin-top: 100px;
+    margin-left: 90px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.package-container-text-box h2{
+    font-size: 35px;
+    color: #2D3133;
+    font-family: "Funnel Display", sans-serif;
+
+}
+
+.package-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.area-container{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+    margin-top: 15px;
+    margin-left: 90px;
+    width: 100%;
+}
+
+.package-image-container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    margin-top: 20px;
+}
+
+.box-1{
+    background-color: #F7FAFC;
+    padding: 20px;
+    margin : 10px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    margin-bottom: 30px;
+    border: 0.5px solid #999999;
+    margin-right: 20px;
+}
+
+.box-1 img{
+    width: 500px;
+    border-radius: 50px;
+}
+
+.text-box-1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    margin-top: 20px;
+}
+
+.text-box-1 h3{
+    font-size: 24px;
+    color: #2D3133;
+    font-family: "Funnel Display", sans-serif;
+}
+
+.text-box-1 p{
+    font-size: 14px;
+    color: #2D3133;
+    font-family: "Funnel Display", sans-serif;
+    margin-top: 10px;
+}
+
+footer{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F7FAFC;
+    flex-direction: row;
+}
+
+footer p{
+    margin : 0px 10px;
+}
+
+.footer-nav-links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
